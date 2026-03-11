@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>jQuery Demo</title>
+
+<!-- jQuery library laden -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>Mijn jQuery toepassing</h1>
+
+<button id="knop">Klik op mij</button>
+
+<p id="tekst" style="display:none;">Goedemiddag, dit bericht verschijnt met jQuery.</p>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+
+    $("#knop").click(function(){
+        $("#tekst").fadeIn();
+    });
+
+});
+</script>
+
+</body>
+</html>
+<script>
+$(document).ready(function(){
+   // jouw jQuery
+});
+</script>
